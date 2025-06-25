@@ -1,0 +1,40 @@
+spring:
+  datasource:
+    type: com.alibaba.druid.pool.DruidDataSource
+    druid:
+      url: jdbc:mysql://localhost:3306/copilot_poem?serverTimezone=Asia/Shanghai&characterEncoding=utf-8
+      username: copilot
+      password: 123456
+      driver-class-name: com.mysql.cj.jdbc.Driver
+      initial-size: 5
+      min-idle: 5
+      max-active: 20
+      max-wait: 60000
+      stat-view-servlet:
+        enabled: true
+        url-pattern: /druid/*
+        login-username: admin
+        login-password: admin
+          
+  jpa:
+      properties: 
+        hibernate:
+          archive:
+            scanner: org.hibernate.boot.archive.scan.internal.StandardScanner #解决新版Hibernate找不到hbm.xml文件问题
+          show_sql: true
+          format_sql: true
+          ddl-auto: none
+          jdbc.batch_size: 100
+          order_inserts: true
+          order_updates: true
+          jdbc.time_zone: Asia/Shanghai
+          generate_statistics: false
+          cache:
+            use_second_level_cache: false
+            use_query_cache: false
+          entitymanager:
+            class: org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean
+            mappingDirectoryLocations: classpath:named-sql
+          packagesToScan:
+      hibernate:
+        ddl-auto: none #配置hibernate不自动执行ddl是在这里, 而不是上面的spring.jpa.properties.hibernate.ddl-auto          
