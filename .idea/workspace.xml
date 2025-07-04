@@ -4,24 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="86725abb-ab57-4275-8b40-f262c72c4caf" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/boot-sharding-jdbc/schema.sql" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-sharding-jdbc/src/main/java/com/awesomecopilot/sharding/config/JpaConfig.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-sharding-jdbc/src/main/java/com/awesomecopilot/sharding/controller/OrderController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-sharding-jdbc/src/main/java/com/awesomecopilot/sharding/entity/OrderEntity.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-sharding-jdbc/src/main/java/com/awesomecopilot/sharding/entity/PayOrder.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-sharding-jdbc/src/main/java/com/awesomecopilot/sharding/entity/User.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-sharding-jdbc/src/main/java/com/awesomecopilot/sharding/service/OrderService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-sharding-jdbc/src/main/resources/logback-spring.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-sharding-jdbc/src/main/resources/sharding.yaml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-sharding-jdbc/src/test/java/com/awesomecopilot/sharding/ShardingSphereJdbcTableApplicationTests.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-sharding-jdbc/src/test/resources/logback-spring.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-orm/target/classes/application.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-sharding-jdbc/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/boot-sharding-jdbc/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-sharding-jdbc/src/main/resources/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/boot-sharding-jdbc/src/main/resources/application.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-sharding-jdbc/target/classes/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/boot-sharding-jdbc/target/classes/application.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-    </list>
+    <list default="true" id="86725abb-ab57-4275-8b40-f262c72c4caf" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -35,6 +18,11 @@
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="17.0.0-jdk8" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="MavenImportPreferences">
@@ -68,6 +56,8 @@
     "JUnit.ShardingSphereJdbcTableApplicationTests.printConfig.executor": "Debug",
     "JUnit.ShardingSphereJdbcTableApplicationTests.testInsert.executor": "Debug",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Notification.DisplayName-DoNotAsk-DatabaseConfigFileWatcher.found": "Database connection parameters found",
+    "Notification.DoNotAsk-DatabaseConfigFileWatcher.found": "true",
     "RequestMappingsPanelOrder0": "0",
     "RequestMappingsPanelOrder1": "1",
     "RequestMappingsPanelWidth0": "75",
@@ -169,10 +159,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="JUnit.ShardingSphereJdbcTableApplicationTests.testInsert" />
-        <item itemvalue="JUnit.ShardingSphereJdbcTableApplicationTests.printConfig" />
         <item itemvalue="Spring Boot.ShardingApplication" />
         <item itemvalue="Spring Boot.PoemApplication" />
+        <item itemvalue="JUnit.ShardingSphereJdbcTableApplicationTests.testInsert" />
+        <item itemvalue="JUnit.ShardingSphereJdbcTableApplicationTests.printConfig" />
+        <item itemvalue="JUnit.ShardingSphereJdbcTableApplicationTests.testInsert" />
       </list>
     </recent_temporary>
   </component>
@@ -209,6 +200,8 @@
       <workItem from="1751421646852" duration="949000" />
       <workItem from="1751422615522" duration="4403000" />
       <workItem from="1751442359429" duration="11241000" />
+      <workItem from="1751594876724" duration="56000" />
+      <workItem from="1751610134724" duration="1832000" />
     </task>
     <servers />
   </component>
