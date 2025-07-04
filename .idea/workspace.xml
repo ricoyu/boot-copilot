@@ -4,7 +4,24 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="86725abb-ab57-4275-8b40-f262c72c4caf" name="Changes" comment="" />
+    <list default="true" id="86725abb-ab57-4275-8b40-f262c72c4caf" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/boot-sharding-jdbc/schema.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-sharding-jdbc/src/main/java/com/awesomecopilot/sharding/config/JpaConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-sharding-jdbc/src/main/java/com/awesomecopilot/sharding/controller/OrderController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-sharding-jdbc/src/main/java/com/awesomecopilot/sharding/entity/OrderEntity.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-sharding-jdbc/src/main/java/com/awesomecopilot/sharding/entity/PayOrder.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-sharding-jdbc/src/main/java/com/awesomecopilot/sharding/entity/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-sharding-jdbc/src/main/java/com/awesomecopilot/sharding/service/OrderService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-sharding-jdbc/src/main/resources/logback-spring.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-sharding-jdbc/src/main/resources/sharding.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-sharding-jdbc/src/test/java/com/awesomecopilot/sharding/ShardingSphereJdbcTableApplicationTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-sharding-jdbc/src/test/resources/logback-spring.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-orm/target/classes/application.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-sharding-jdbc/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/boot-sharding-jdbc/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-sharding-jdbc/src/main/resources/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/boot-sharding-jdbc/src/main/resources/application.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-sharding-jdbc/target/classes/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/boot-sharding-jdbc/target/classes/application.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -16,6 +33,9 @@
         <option value="Class" />
       </list>
     </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="MavenImportPreferences">
     <option name="generalSettings">
@@ -35,6 +55,9 @@
   &quot;associatedIndex&quot;: 6
 }</component>
   <component name="ProjectId" id="2uAGDsVmrmJ5xpWkssdgDEWYkfF" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showExcludedFiles" value="false" />
@@ -42,6 +65,8 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "JUnit.ShardingSphereJdbcTableApplicationTests.printConfig.executor": "Debug",
+    "JUnit.ShardingSphereJdbcTableApplicationTests.testInsert.executor": "Debug",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RequestMappingsPanelOrder0": "0",
     "RequestMappingsPanelOrder1": "1",
@@ -49,9 +74,11 @@
     "RequestMappingsPanelWidth1": "75",
     "RunOnceActivity.OpenProjectViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "Spring Boot.PoemApplication.executor": "Debug",
     "Spring Boot.ShardingApplication.executor": "Debug",
-    "last_opened_file_path": "D:/Learning/boot-copilot",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "D:/Learning/boot-copilot/boot-sharding-jdbc/src/main/resources",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -60,7 +87,7 @@
     "project.structure.last.edited": "SDKs",
     "project.structure.proportion": "0.0",
     "project.structure.side.proportion": "0.2",
-    "settings.editor.selected.configurable": "preferences.pluginManager",
+    "settings.editor.selected.configurable": "File.Encoding",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
@@ -69,6 +96,8 @@
   </component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\Learning\boot-copilot\boot-sharding-jdbc\src\main\resources" />
+      <recent name="D:\Learning\boot-copilot\boot-sharding-jdbc\src\test\resources" />
       <recent name="D:\Learning\boot-copilot" />
     </key>
   </component>
@@ -79,7 +108,39 @@
       </set>
     </option>
   </component>
-  <component name="RunManager" selected="Spring Boot.ShardingApplication">
+  <component name="RunManager" selected="JUnit.ShardingSphereJdbcTableApplicationTests.testInsert">
+    <configuration name="ShardingSphereJdbcTableApplicationTests.printConfig" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="boot-sharding-jdbc" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.awesomecopilot.sharding.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.awesomecopilot.sharding" />
+      <option name="MAIN_CLASS_NAME" value="com.awesomecopilot.sharding.ShardingSphereJdbcTableApplicationTests" />
+      <option name="METHOD_NAME" value="printConfig" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ShardingSphereJdbcTableApplicationTests.testInsert" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="boot-sharding-jdbc" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.awesomecopilot.sharding.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.awesomecopilot.sharding" />
+      <option name="MAIN_CLASS_NAME" value="com.awesomecopilot.sharding.ShardingSphereJdbcTableApplicationTests" />
+      <option name="METHOD_NAME" value="testInsert" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="PoemApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
       <module name="boot-orm" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="com.copilot.boot.poem.PoemApplication" />
@@ -108,6 +169,8 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="JUnit.ShardingSphereJdbcTableApplicationTests.testInsert" />
+        <item itemvalue="JUnit.ShardingSphereJdbcTableApplicationTests.printConfig" />
         <item itemvalue="Spring Boot.ShardingApplication" />
         <item itemvalue="Spring Boot.PoemApplication" />
       </list>
@@ -139,11 +202,48 @@
       <workItem from="1744019208715" duration="1023000" />
       <workItem from="1750676837071" duration="1661000" />
       <workItem from="1750681614568" duration="1835000" />
-      <workItem from="1750850806755" duration="1071000" />
+      <workItem from="1750850806755" duration="5145000" />
+      <workItem from="1750899742814" duration="6906000" />
+      <workItem from="1750923747206" duration="4711000" />
+      <workItem from="1751191170622" duration="14000" />
+      <workItem from="1751421646852" duration="949000" />
+      <workItem from="1751422615522" duration="4403000" />
+      <workItem from="1751442359429" duration="11241000" />
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/boot-sharding-jdbc/src/main/java/com/awesomecopilot/sharding/controller/OrderController.java</url>
+          <line>19</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>jar://$PROJECT_DIR$/../../.m2/com/awesomecopilot/copilot-orm/17.0.0/copilot-orm-17.0.0-sources.jar!/com/awesomecopilot/orm/dao/JpaDao.java</url>
+          <line>303</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/boot-sharding-jdbc/src/test/java/com/awesomecopilot/sharding/ShardingSphereJdbcTableApplicationTests.java</url>
+          <line>33</line>
+          <option name="timeStamp" value="5" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>jar://$PROJECT_DIR$/../../.m2/org/springframework/boot/spring-boot-autoconfigure/3.2.4/spring-boot-autoconfigure-3.2.4-sources.jar!/org/springframework/boot/autoconfigure/jdbc/DataSourceProperties.java</url>
+          <line>185</line>
+          <option name="timeStamp" value="9" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/boot-sharding-jdbc/src/test/java/com/awesomecopilot/sharding/ShardingSphereJdbcTableApplicationTests.java</url>
+          <line>26</line>
+          <option name="timeStamp" value="10" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>
