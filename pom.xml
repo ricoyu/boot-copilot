@@ -16,6 +16,7 @@
 
     <modules>
         <module>boot-orm</module>
+        <module>boot-auth</module>
         <module>boot-sharding-jdbc</module>
     </modules>
 
@@ -90,6 +91,21 @@
         <dependency>
             <groupId>com.awesomecopilot</groupId>
             <artifactId>copilot-orm</artifactId>
+            <version>17.0.0</version>
+        </dependency>
+        <dependency>
+            <groupId>com.awesomecopilot</groupId>
+            <artifactId>copilot-codec</artifactId>
+            <version>17.0.0</version>
+        </dependency>
+        <dependency>
+            <groupId>com.awesomecopilot</groupId>
+            <artifactId>copilot-networking</artifactId>
+            <version>17.0.0</version>
+        </dependency>
+        <dependency>
+            <groupId>com.awesomecopilot</groupId>
+            <artifactId>copilot-web</artifactId>
             <version>17.0.0</version>
         </dependency>
         <!-- JUnit 5 API -->

@@ -1,0 +1,35 @@
+server.port: 8086
+#server.port: 0
+
+spring:
+  application:
+    name: product-service
+  config:
+    import:
+#      - optional:nacos:seata-client.yaml
+      - optional:nacos:boot-common.yaml
+      - nacos:cipher-aes-ds-jpa.yaml
+  cloud:
+    nacos:
+      server-addr: localhost:8848 #这是Ubuntu中Nginx反向代理的Nacos集群
+      username: nacos
+      password: 123456
+      discovery:
+        metadata:
+          nickname: 三少爷
+
+management.endpoints.web.exposure.include: '*'
+copilot:
+  idemtotent:
+    enabled: true
+  sentinel:
+    sentinel-auth-enabled: true
+  orm:
+    logical-delete:
+      enabled: true
+
+  filter:
+    tenant:
+      mandatory: true
+      excludeUrls:
+        - /**
