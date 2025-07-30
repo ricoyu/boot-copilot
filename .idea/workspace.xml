@@ -5,18 +5,48 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="835668d6-3ab4-4be8-beec-7ab17a2a99cc" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/boot-auth/auth-service/readme.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-auth/auth-service/src/main/java/com/copilot/boot/auth/config/AuthConfig.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-auth/auth-service/src/main/java/com/copilot/boot/auth/controller/AuthController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-auth/auth-service/src/main/java/com/copilot/boot/auth/dto/SysPermissionDTO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-auth/auth-service/src/main/java/com/copilot/boot/auth/dto/SysRoleDTO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-auth/auth-service/src/main/java/com/copilot/boot/auth/entity/SysPermission.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-auth/auth-service/src/main/java/com/copilot/boot/auth/entity/SysRole.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-auth/auth-service/src/main/java/com/copilot/boot/auth/entity/SysUser.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-auth/auth-service/src/main/java/com/copilot/boot/auth/service/JdbcUserDetailsService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-auth/auth-service/src/main/resources/redis.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-orm/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/boot-orm/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-orm/target/classes/named-sql/Poem.hbm.xml" beforeDir="false" afterPath="$PROJECT_DIR$/boot-orm/target/classes/named-sql/Poem.hbm.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-tidb/tidb-copilot/src/main/java/com/awesomecopilot/tidb/copilot/entity/Employee.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-tidb/tidb-copilot/src/main/resources/ds.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-tidb/tidb-copilot/src/test/java/com/awesomecopilot/tidb/copilot/TiDBApplicationTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-tidb/tidb-copilot/src/test/resources/logback-spring.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/auth-service/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/auth-service/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/config/DeletedTenantIdConditionInterceptor.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/config/DeletedTenantIdConditionInterceptor.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/config/JpaConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/config/JpaConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/controller/AppCategoryController.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/controller/AppCategoryController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/controller/AppProductSkuController.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/controller/AppProductSkuController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/controller/AppProductSpuController.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/controller/AppProductSpuController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/dto/StorageDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/dto/StorageDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/entity/ProductBrowseHistory.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/entity/ProductBrowseHistory.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/entity/ProductCategory.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/entity/ProductCategory.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/entity/ProductSku.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/entity/ProductSku.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/entity/ProductSpu.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/entity/ProductSpu.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/enums/ProductSpuStatusEnum.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/enums/ProductSpuStatusEnum.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/service/ProductBrowseHistoryService.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/service/ProductBrowseHistoryService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/service/ProductSkuService.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/service/ProductSkuService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/service/ProductSpuService.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/service/ProductSpuService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/service/category/ProductCategoryService.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/service/category/ProductCategoryService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/vo/AppCategoryRespVO.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/vo/AppCategoryRespVO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/vo/AppProductPropertyValueDetailRespVO.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/vo/AppProductPropertyValueDetailRespVO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/vo/AppProductSpuDetailRespVO.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/vo/AppProductSpuDetailRespVO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/vo/AppProductSpuPageReqVO.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/vo/AppProductSpuPageReqVO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/vo/AppProductSpuRespVO.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/vo/AppProductSpuRespVO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/vo/ProductCategoryListReqVO.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/vo/ProductCategoryListReqVO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/vo/ProductSpuVO.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/vo/ProductSpuVO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/src/main/java/com/copilot/boot/poem/PoemApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/src/main/java/com/copilot/boot/poem/config/PoemAppConfig.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/src/main/java/com/copilot/boot/poem/controller/PoetryController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/src/main/java/com/copilot/boot/poem/dto/CreatePoetryDTO.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/src/main/java/com/copilot/boot/poem/entity/BaseEntity.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/src/main/java/com/copilot/boot/poem/entity/Poem.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/src/main/java/com/copilot/boot/poem/entity/Poet.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/src/main/java/com/copilot/boot/poem/exception/ResourceNotFoundException.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/src/main/java/com/copilot/boot/poem/service/PoetryService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/src/main/java/com/copilot/boot/poem/vo/AppProductSpuRespVO.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/src/main/java/com/copilot/boot/poem/vo/PoetryVO.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/src/main/resources/application.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/src/main/resources/named-sql/Poem.hbm.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-sharding-jdbc/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/boot-sharding-jdbc/pom.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -43,9 +73,9 @@
       </MavenGeneralSettings>
     </option>
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 6
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
   <component name="ProjectId" id="30G22vlhHtzJCFB9BmGjaattHGM" />
   <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="2" id="Add" />
@@ -55,31 +85,44 @@
     <option name="showExcludedFiles" value="false" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RequestMappingsPanelOrder0": "0",
-    "RequestMappingsPanelOrder1": "1",
-    "RequestMappingsPanelWidth0": "75",
-    "RequestMappingsPanelWidth1": "75",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "Spring Boot.AuthApplication.executor": "Debug",
-    "git-widget-placeholder": "master",
-    "last_opened_file_path": "D:/Learning/boot-copilot/boot-auth/auth-service/src/main/resources",
-    "node.js.detected.package.eslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "run.configurations.included.in.services": "true",
-    "settings.editor.selected.configurable": "File.Encoding",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;JUnit.TiDBApplicationTest.testBetweenPaging.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.TiDBApplicationTest.testCount.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.TiDBApplicationTest.testGetById.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.TiDBApplicationTest.testPaging.executor&quot;: &quot;Debug&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Notification.DisplayName-DoNotAsk-Database detector&quot;: &quot;数据库检测器&quot;,
+    &quot;Notification.DisplayName-DoNotAsk-DatabaseConfigFileWatcher.found&quot;: &quot;Database connection parameters found&quot;,
+    &quot;Notification.DoNotAsk-Database detector&quot;: &quot;true&quot;,
+    &quot;Notification.DoNotAsk-DatabaseConfigFileWatcher.found&quot;: &quot;true&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;Spring Boot.AuthApplication.executor&quot;: &quot;Debug&quot;,
+    &quot;Spring Boot.TiDBApplication.executor&quot;: &quot;Debug&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/Learning/boot-copilot/boot-tidb/tidb-copilot/src/test/resources&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;run.configurations.included.in.services&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RebelAgentSelection">
     <selection>jr</selection>
   </component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\Learning\boot-copilot\boot-tidb\tidb-copilot\src\test\resources" />
       <recent name="D:\Learning\boot-copilot\boot-auth\auth-service\src\main\resources" />
       <recent name="D:\Learning\boot-copilot\boot-auth\auth-service\src\main\java\com\copilot\boot\auth\dto" />
       <recent name="D:\Learning\boot-copilot\boot-auth\auth-service\src\main\java\com\copilot\boot\auth\entity" />
@@ -95,7 +138,71 @@
       </set>
     </option>
   </component>
-  <component name="RunManager" selected="Spring Boot.AuthApplication">
+  <component name="RunManager" selected="JUnit.TiDBApplicationTest.testPaging">
+    <configuration name="TiDBApplicationTest.testBetweenPaging" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="tidb-copilot" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.awesomecopilot.tidb.copilot.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.awesomecopilot.tidb.copilot" />
+      <option name="MAIN_CLASS_NAME" value="com.awesomecopilot.tidb.copilot.TiDBApplicationTest" />
+      <option name="METHOD_NAME" value="testBetweenPaging" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TiDBApplicationTest.testCount" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="tidb-copilot" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.awesomecopilot.tidb.copilot.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.awesomecopilot.tidb.copilot" />
+      <option name="MAIN_CLASS_NAME" value="com.awesomecopilot.tidb.copilot.TiDBApplicationTest" />
+      <option name="METHOD_NAME" value="testCount" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TiDBApplicationTest.testGetById" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="tidb-copilot" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.awesomecopilot.tidb.copilot.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.awesomecopilot.tidb.copilot" />
+      <option name="MAIN_CLASS_NAME" value="com.awesomecopilot.tidb.copilot.TiDBApplicationTest" />
+      <option name="METHOD_NAME" value="testGetById" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TiDBApplicationTest.testPaging" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="tidb-copilot" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.awesomecopilot.tidb.copilot.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.awesomecopilot.tidb.copilot" />
+      <option name="MAIN_CLASS_NAME" value="com.awesomecopilot.tidb.copilot.TiDBApplicationTest" />
+      <option name="METHOD_NAME" value="testPaging" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="AuthApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <module name="auth-service" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="com.copilot.boot.auth.AuthApplication" />
@@ -124,15 +231,30 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="TiDBApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="tidb-copilot" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.awesomecopilot.tidb.copilot.TiDBApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.TiDBApplicationTest.testPaging" />
+        <item itemvalue="JUnit.TiDBApplicationTest.testBetweenPaging" />
+        <item itemvalue="JUnit.TiDBApplicationTest.testCount" />
+        <item itemvalue="JUnit.TiDBApplicationTest.testGetById" />
+      </list>
+    </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
         <option value="bundled-jdk-9823dce3aa75-fbdcb00ec9e3-intellij.indexing.shared.core-IU-251.25410.129" />
-        <option value="bundled-js-predefined-d6986cc7102b-6a121458b545-JavaScript-IU-251.25410.129" />
       </set>
     </attachedChunks>
   </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="835668d6-3ab4-4be8-beec-7ab17a2a99cc" name="Changes" comment="" />
@@ -140,7 +262,19 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1753239385769</updated>
-      <workItem from="1753239386773" duration="6482000" />
+      <workItem from="1753239386773" duration="9701000" />
+      <workItem from="1753517764782" duration="2851000" />
+      <workItem from="1753520626503" duration="1200000" />
+      <workItem from="1753523513550" duration="5621000" />
+      <workItem from="1753569578946" duration="2912000" />
+      <workItem from="1753586724355" duration="5819000" />
+      <workItem from="1753605161657" duration="309000" />
+      <workItem from="1753605683598" duration="24000" />
+      <workItem from="1753606285442" duration="8567000" />
+      <workItem from="1753623101537" duration="463000" />
+      <workItem from="1753667991284" duration="956000" />
+      <workItem from="1753668954185" duration="752000" />
+      <workItem from="1753695966712" duration="1390000" />
     </task>
     <servers />
   </component>
@@ -151,9 +285,14 @@
     <breakpoint-manager>
       <breakpoints>
         <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/boot-auth/auth-service/src/main/java/com/copilot/boot/auth/service/JdbcUserDetailsService.java</url>
-          <line>60</line>
-          <option name="timeStamp" value="8" />
+          <url>file://$PROJECT_DIR$/boot-tidb/tidb-copilot/src/test/java/com/awesomecopilot/tidb/copilot/TiDBApplicationTest.java</url>
+          <line>69</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/boot-tidb/tidb-copilot/src/test/java/com/awesomecopilot/tidb/copilot/TiDBApplicationTest.java</url>
+          <line>46</line>
+          <option name="timeStamp" value="2" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
