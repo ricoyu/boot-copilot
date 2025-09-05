@@ -1,0 +1,235 @@
+2025-07-28 10:16:13.612  INFO  [26404] --- [ckground-preinit] org.hibernate.validator.internal.util.Version:   L21 - HV000001: Hibernate Validator 8.0.1.Final
+2025-07-28 10:16:13.675  INFO  [26404] --- [            main] esomecopilot.tidb.copilot.TiDBApplicationTest:   L50 - Starting TiDBApplicationTest using Java 17.0.11 with PID 26404 (started by ricoyu in D:\Learning\boot-copilot\boot-tidb\tidb-copilot)
+2025-07-28 10:16:13.677  INFO  [26404] --- [            main] esomecopilot.tidb.copilot.TiDBApplicationTest:   L654 - No active profile set, falling back to 1 default profile: "default"
+2025-07-28 10:16:14.462  INFO  [26404] --- [            main] sitory.config.RepositoryConfigurationDelegate:   L139 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-07-28 10:16:14.481  INFO  [26404] --- [            main] sitory.config.RepositoryConfigurationDelegate:   L208 - Finished Spring Data repository scanning in 12 ms. Found 0 JPA repository interfaces.
+2025-07-28 10:16:14.865  INFO  [26404] --- [            main] t3.autoconfigure.DruidDataSourceAutoConfigure:   L68 - Init DruidDataSource
+2025-07-28 10:16:15.376  INFO  [26404] --- [            main] com.alibaba.druid.pool.DruidDataSource       :   L1002 - {dataSource-1} inited
+2025-07-28 10:16:15.511  INFO  [26404] --- [            main] org.hibernate.jpa.internal.util.LogHelper    :   L31 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-07-28 10:16:15.614  INFO  [26404] --- [            main] org.hibernate.Version                        :   L44 - HHH000412: Hibernate ORM core version 6.5.2.Final
+2025-07-28 10:16:15.678  INFO  [26404] --- [            main] bernate.cache.internal.RegionFactoryInitiator:   L50 - HHH000026: Second-level cache disabled
+2025-07-28 10:16:16.308  INFO  [26404] --- [            main] jpa.persistenceunit.SpringPersistenceUnitInfo:   L87 - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-07-28 10:16:16.387  WARN  [26404] --- [            main] org.hibernate.dialect.Dialect                :   L354 - HHH000511: The 5.7.25 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly. The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2025-07-28 10:16:16.392  WARN  [26404] --- [            main] org.hibernate.orm.deprecation                :   L153 - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-07-28 10:16:17.163  INFO  [26404] --- [            main] on.jta.platform.internal.JtaPlatformInitiator:   L59 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-07-28 10:16:17.167  INFO  [26404] --- [            main] rm.jpa.LocalContainerEntityManagerFactoryBean:   L437 - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-07-28 10:16:17.696  WARN  [26404] --- [            main] .jpa.JpaBaseConfiguration$JpaWebConfiguration:   L232 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-07-28 10:16:18.772  INFO  [26404] --- [            main] esomecopilot.tidb.copilot.TiDBApplicationTest:   L56 - Started TiDBApplicationTest in 5.576 seconds (process running for 7.004)
+2025-07-28 10:16:22.047  INFO  [26404] --- [            main] m.awesomecopilot.orm.dao.CriteriaQueryBuilder:   L251 - between(propertyName, values) 只支持java.util.Date, java.lang.Long, java.time.LocalDateTime类型
+2025-07-28 10:16:23.966  DEBUG [26404] --- [            main] org.hibernate.SQL                            :   L135 - 
+    SELECT
+        count(e1_0.id) 
+    FROM
+        employee e1_0 
+    WHERE
+        deleted = 0
+2025-07-28 10:16:28.142  DEBUG [26404] --- [            main] org.hibernate.SQL                            :   L135 - 
+    SELECT
+        e1_0.id,
+        e1_0.address,
+        e1_0.age,
+        e1_0.create_time,
+        e1_0.deleted,
+        e1_0.emp_id,
+        e1_0.full_name,
+        e1_0.gender,
+        e1_0.salary,
+        e1_0.update_time,
+        e1_0.username 
+    FROM
+        employee e1_0 
+    WHERE
+        deleted = 0 
+    ORDER BY
+        e1_0.salary DESC 
+    LIMIT
+        ?, ?
+2025-07-28 10:16:28.157  TRACE [26404] --- [            main] org.hibernate.orm.jdbc.bind                  :   L24 - binding parameter (1:INTEGER) <- [10]
+2025-07-28 10:16:28.161  TRACE [26404] --- [            main] org.hibernate.orm.jdbc.bind                  :   L24 - binding parameter (2:INTEGER) <- [10]
+2025-07-28 10:16:37.801  INFO  [26404] --- [tionShutdownHook] rm.jpa.LocalContainerEntityManagerFactoryBean:   L650 - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-07-28 10:16:37.804  INFO  [26404] --- [tionShutdownHook] com.alibaba.druid.pool.DruidDataSource       :   L2204 - {dataSource-1} closing ...
+2025-07-28 10:16:37.813  INFO  [26404] --- [tionShutdownHook] com.alibaba.druid.pool.DruidDataSource       :   L2277 - {dataSource-1} closed
+2025-07-28 10:24:02.007  INFO  [29508] --- [ckground-preinit] org.hibernate.validator.internal.util.Version:   L21 - HV000001: Hibernate Validator 8.0.1.Final
+2025-07-28 10:24:02.067  INFO  [29508] --- [            main] esomecopilot.tidb.copilot.TiDBApplicationTest:   L50 - Starting TiDBApplicationTest using Java 17.0.11 with PID 29508 (started by ricoyu in D:\Learning\boot-copilot\boot-tidb\tidb-copilot)
+2025-07-28 10:24:02.069  INFO  [29508] --- [            main] esomecopilot.tidb.copilot.TiDBApplicationTest:   L654 - No active profile set, falling back to 1 default profile: "default"
+2025-07-28 10:24:02.844  INFO  [29508] --- [            main] sitory.config.RepositoryConfigurationDelegate:   L139 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-07-28 10:24:02.865  INFO  [29508] --- [            main] sitory.config.RepositoryConfigurationDelegate:   L208 - Finished Spring Data repository scanning in 13 ms. Found 0 JPA repository interfaces.
+2025-07-28 10:24:03.247  INFO  [29508] --- [            main] t3.autoconfigure.DruidDataSourceAutoConfigure:   L68 - Init DruidDataSource
+2025-07-28 10:24:03.745  INFO  [29508] --- [            main] com.alibaba.druid.pool.DruidDataSource       :   L1002 - {dataSource-1} inited
+2025-07-28 10:24:03.883  INFO  [29508] --- [            main] org.hibernate.jpa.internal.util.LogHelper    :   L31 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-07-28 10:24:03.962  INFO  [29508] --- [            main] org.hibernate.Version                        :   L44 - HHH000412: Hibernate ORM core version 6.5.2.Final
+2025-07-28 10:24:04.015  INFO  [29508] --- [            main] bernate.cache.internal.RegionFactoryInitiator:   L50 - HHH000026: Second-level cache disabled
+2025-07-28 10:24:04.602  INFO  [29508] --- [            main] jpa.persistenceunit.SpringPersistenceUnitInfo:   L87 - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-07-28 10:24:04.677  WARN  [29508] --- [            main] org.hibernate.dialect.Dialect                :   L354 - HHH000511: The 5.7.25 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly. The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2025-07-28 10:24:04.682  WARN  [29508] --- [            main] org.hibernate.orm.deprecation                :   L153 - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-07-28 10:24:05.406  INFO  [29508] --- [            main] on.jta.platform.internal.JtaPlatformInitiator:   L59 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-07-28 10:24:05.409  INFO  [29508] --- [            main] rm.jpa.LocalContainerEntityManagerFactoryBean:   L437 - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-07-28 10:24:05.858  WARN  [29508] --- [            main] .jpa.JpaBaseConfiguration$JpaWebConfiguration:   L232 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-07-28 10:24:06.796  INFO  [29508] --- [            main] esomecopilot.tidb.copilot.TiDBApplicationTest:   L56 - Started TiDBApplicationTest in 5.203 seconds (process running for 6.151)
+2025-07-28 10:24:12.900  DEBUG [29508] --- [            main] org.hibernate.SQL                            :   L135 - 
+    SELECT
+        count(e1_0.id) 
+    FROM
+        employee e1_0 
+    WHERE
+        e1_0.salary BETWEEN ? AND ? 
+        AND deleted = 0
+2025-07-28 10:24:13.465  TRACE [29508] --- [            main] org.hibernate.orm.jdbc.bind                  :   L24 - binding parameter (1:NUMERIC) <- [20000.0]
+2025-07-28 10:24:13.468  TRACE [29508] --- [            main] org.hibernate.orm.jdbc.bind                  :   L24 - binding parameter (2:NUMERIC) <- [40000.0]
+2025-07-28 10:24:14.244  DEBUG [29508] --- [            main] org.hibernate.SQL                            :   L135 - 
+    SELECT
+        e1_0.id,
+        e1_0.address,
+        e1_0.age,
+        e1_0.create_time,
+        e1_0.deleted,
+        e1_0.emp_id,
+        e1_0.full_name,
+        e1_0.gender,
+        e1_0.salary,
+        e1_0.update_time,
+        e1_0.username 
+    FROM
+        employee e1_0 
+    WHERE
+        e1_0.salary BETWEEN ? AND ? 
+        AND deleted = 0 
+    ORDER BY
+        e1_0.salary DESC 
+    LIMIT
+        ?, ?
+2025-07-28 10:24:14.256  TRACE [29508] --- [            main] org.hibernate.orm.jdbc.bind                  :   L24 - binding parameter (1:NUMERIC) <- [20000.0]
+2025-07-28 10:24:14.257  TRACE [29508] --- [            main] org.hibernate.orm.jdbc.bind                  :   L24 - binding parameter (2:NUMERIC) <- [40000.0]
+2025-07-28 10:24:14.258  TRACE [29508] --- [            main] org.hibernate.orm.jdbc.bind                  :   L24 - binding parameter (3:INTEGER) <- [10]
+2025-07-28 10:24:14.261  TRACE [29508] --- [            main] org.hibernate.orm.jdbc.bind                  :   L24 - binding parameter (4:INTEGER) <- [10]
+2025-07-28 10:24:49.463  INFO  [29508] --- [tionShutdownHook] rm.jpa.LocalContainerEntityManagerFactoryBean:   L650 - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-07-28 10:24:49.465  INFO  [29508] --- [tionShutdownHook] com.alibaba.druid.pool.DruidDataSource       :   L2204 - {dataSource-1} closing ...
+2025-07-28 10:24:49.476  INFO  [29508] --- [tionShutdownHook] com.alibaba.druid.pool.DruidDataSource       :   L2277 - {dataSource-1} closed
+2025-07-28 10:25:40.415  INFO  [19860] --- [ckground-preinit] org.hibernate.validator.internal.util.Version:   L21 - HV000001: Hibernate Validator 8.0.1.Final
+2025-07-28 10:25:40.466  INFO  [19860] --- [            main] esomecopilot.tidb.copilot.TiDBApplicationTest:   L50 - Starting TiDBApplicationTest using Java 17.0.11 with PID 19860 (started by ricoyu in D:\Learning\boot-copilot\boot-tidb\tidb-copilot)
+2025-07-28 10:25:40.467  INFO  [19860] --- [            main] esomecopilot.tidb.copilot.TiDBApplicationTest:   L654 - No active profile set, falling back to 1 default profile: "default"
+2025-07-28 10:25:41.195  INFO  [19860] --- [            main] sitory.config.RepositoryConfigurationDelegate:   L139 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-07-28 10:25:41.214  INFO  [19860] --- [            main] sitory.config.RepositoryConfigurationDelegate:   L208 - Finished Spring Data repository scanning in 12 ms. Found 0 JPA repository interfaces.
+2025-07-28 10:25:41.560  INFO  [19860] --- [            main] t3.autoconfigure.DruidDataSourceAutoConfigure:   L68 - Init DruidDataSource
+2025-07-28 10:25:42.002  INFO  [19860] --- [            main] com.alibaba.druid.pool.DruidDataSource       :   L1002 - {dataSource-1} inited
+2025-07-28 10:25:42.137  INFO  [19860] --- [            main] org.hibernate.jpa.internal.util.LogHelper    :   L31 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-07-28 10:25:42.209  INFO  [19860] --- [            main] org.hibernate.Version                        :   L44 - HHH000412: Hibernate ORM core version 6.5.2.Final
+2025-07-28 10:25:42.257  INFO  [19860] --- [            main] bernate.cache.internal.RegionFactoryInitiator:   L50 - HHH000026: Second-level cache disabled
+2025-07-28 10:25:42.798  INFO  [19860] --- [            main] jpa.persistenceunit.SpringPersistenceUnitInfo:   L87 - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-07-28 10:25:42.874  WARN  [19860] --- [            main] org.hibernate.dialect.Dialect                :   L354 - HHH000511: The 5.7.25 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly. The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2025-07-28 10:25:42.880  WARN  [19860] --- [            main] org.hibernate.orm.deprecation                :   L153 - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-07-28 10:25:43.590  INFO  [19860] --- [            main] on.jta.platform.internal.JtaPlatformInitiator:   L59 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-07-28 10:25:43.595  INFO  [19860] --- [            main] rm.jpa.LocalContainerEntityManagerFactoryBean:   L437 - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-07-28 10:25:44.026  WARN  [19860] --- [            main] .jpa.JpaBaseConfiguration$JpaWebConfiguration:   L232 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-07-28 10:25:45.136  INFO  [19860] --- [            main] esomecopilot.tidb.copilot.TiDBApplicationTest:   L56 - Started TiDBApplicationTest in 5.089 seconds (process running for 5.985)
+2025-07-28 10:26:29.330  DEBUG [19860] --- [            main] org.hibernate.SQL                            :   L135 - 
+    SELECT
+        count(e1_0.id) 
+    FROM
+        employee e1_0 
+    WHERE
+        e1_0.salary BETWEEN ? AND ? 
+        AND deleted = 0
+2025-07-28 10:26:29.816  TRACE [19860] --- [            main] org.hibernate.orm.jdbc.bind                  :   L24 - binding parameter (1:NUMERIC) <- [10000.0]
+2025-07-28 10:26:29.819  TRACE [19860] --- [            main] org.hibernate.orm.jdbc.bind                  :   L24 - binding parameter (2:NUMERIC) <- [20000.0]
+2025-07-28 10:26:30.582  DEBUG [19860] --- [            main] org.hibernate.SQL                            :   L135 - 
+    SELECT
+        e1_0.id,
+        e1_0.address,
+        e1_0.age,
+        e1_0.create_time,
+        e1_0.deleted,
+        e1_0.emp_id,
+        e1_0.full_name,
+        e1_0.gender,
+        e1_0.salary,
+        e1_0.update_time,
+        e1_0.username 
+    FROM
+        employee e1_0 
+    WHERE
+        e1_0.salary BETWEEN ? AND ? 
+        AND deleted = 0 
+    ORDER BY
+        e1_0.salary DESC 
+    LIMIT
+        ?, ?
+2025-07-28 10:26:30.596  TRACE [19860] --- [            main] org.hibernate.orm.jdbc.bind                  :   L24 - binding parameter (1:NUMERIC) <- [10000.0]
+2025-07-28 10:26:30.596  TRACE [19860] --- [            main] org.hibernate.orm.jdbc.bind                  :   L24 - binding parameter (2:NUMERIC) <- [20000.0]
+2025-07-28 10:26:30.597  TRACE [19860] --- [            main] org.hibernate.orm.jdbc.bind                  :   L24 - binding parameter (3:INTEGER) <- [10]
+2025-07-28 10:26:30.599  TRACE [19860] --- [            main] org.hibernate.orm.jdbc.bind                  :   L24 - binding parameter (4:INTEGER) <- [10]
+2025-07-28 10:26:52.490  INFO  [19860] --- [tionShutdownHook] rm.jpa.LocalContainerEntityManagerFactoryBean:   L650 - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-07-28 10:26:52.491  INFO  [19860] --- [tionShutdownHook] com.alibaba.druid.pool.DruidDataSource       :   L2204 - {dataSource-1} closing ...
+2025-07-28 10:26:52.498  INFO  [19860] --- [tionShutdownHook] com.alibaba.druid.pool.DruidDataSource       :   L2277 - {dataSource-1} closed
+2025-07-28 18:45:06.264  INFO  [25772] --- [ckground-preinit] org.hibernate.validator.internal.util.Version:   L21 - HV000001: Hibernate Validator 8.0.1.Final
+2025-07-28 18:45:06.331  INFO  [25772] --- [            main] esomecopilot.tidb.copilot.TiDBApplicationTest:   L50 - Starting TiDBApplicationTest using Java 17.0.11 with PID 25772 (started by ricoyu in D:\Learning\boot-copilot\boot-tidb\tidb-copilot)
+2025-07-28 18:45:06.333  INFO  [25772] --- [            main] esomecopilot.tidb.copilot.TiDBApplicationTest:   L654 - No active profile set, falling back to 1 default profile: "default"
+2025-07-28 18:45:07.052  INFO  [25772] --- [            main] sitory.config.RepositoryConfigurationDelegate:   L139 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-07-28 18:45:07.073  INFO  [25772] --- [            main] sitory.config.RepositoryConfigurationDelegate:   L208 - Finished Spring Data repository scanning in 14 ms. Found 0 JPA repository interfaces.
+2025-07-28 18:45:07.465  INFO  [25772] --- [            main] t3.autoconfigure.DruidDataSourceAutoConfigure:   L68 - Init DruidDataSource
+2025-07-28 18:45:07.976  INFO  [25772] --- [            main] com.alibaba.druid.pool.DruidDataSource       :   L1002 - {dataSource-1} inited
+2025-07-28 18:45:08.135  INFO  [25772] --- [            main] org.hibernate.jpa.internal.util.LogHelper    :   L31 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-07-28 18:45:08.235  INFO  [25772] --- [            main] org.hibernate.Version                        :   L44 - HHH000412: Hibernate ORM core version 6.5.2.Final
+2025-07-28 18:45:08.292  INFO  [25772] --- [            main] bernate.cache.internal.RegionFactoryInitiator:   L50 - HHH000026: Second-level cache disabled
+2025-07-28 18:45:08.778  INFO  [25772] --- [            main] jpa.persistenceunit.SpringPersistenceUnitInfo:   L87 - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-07-28 18:45:08.842  WARN  [25772] --- [            main] org.hibernate.dialect.Dialect                :   L354 - HHH000511: The 5.7.25 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly. The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2025-07-28 18:45:08.846  WARN  [25772] --- [            main] org.hibernate.orm.deprecation                :   L153 - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-07-28 18:45:09.594  INFO  [25772] --- [            main] on.jta.platform.internal.JtaPlatformInitiator:   L59 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-07-28 18:45:09.597  INFO  [25772] --- [            main] rm.jpa.LocalContainerEntityManagerFactoryBean:   L437 - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-07-28 18:45:10.041  WARN  [25772] --- [            main] .jpa.JpaBaseConfiguration$JpaWebConfiguration:   L232 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-07-28 18:45:10.979  INFO  [25772] --- [            main] esomecopilot.tidb.copilot.TiDBApplicationTest:   L56 - Started TiDBApplicationTest in 5.091 seconds (process running for 6.355)
+2025-07-28 18:45:17.539  DEBUG [25772] --- [            main] org.hibernate.SQL                            :   L135 - 
+    SELECT
+        count(e1_0.id) 
+    FROM
+        employee e1_0 
+    WHERE
+        e1_0.username = ? 
+        AND e1_0.salary >= ? 
+        AND e1_0.gender IS NOT NULL 
+        AND e1_0.full_name <> ? 
+        AND e1_0.age IN (?, ?, ?, ?) 
+        AND deleted = 0
+2025-07-28 18:45:18.046  TRACE [25772] --- [            main] org.hibernate.orm.jdbc.bind                  :   L24 - binding parameter (1:VARCHAR) <- [michael66]
+2025-07-28 18:45:18.048  TRACE [25772] --- [            main] org.hibernate.orm.jdbc.bind                  :   L24 - binding parameter (2:NUMERIC) <- [7111.21]
+2025-07-28 18:45:18.051  TRACE [25772] --- [            main] org.hibernate.orm.jdbc.bind                  :   L24 - binding parameter (3:VARCHAR) <- [Latoya Williams]
+2025-07-28 18:45:18.052  TRACE [25772] --- [            main] org.hibernate.orm.jdbc.bind                  :   L24 - binding parameter (4:INTEGER) <- [38]
+2025-07-28 18:45:18.054  TRACE [25772] --- [            main] org.hibernate.orm.jdbc.bind                  :   L24 - binding parameter (5:INTEGER) <- [42]
+2025-07-28 18:45:18.055  TRACE [25772] --- [            main] org.hibernate.orm.jdbc.bind                  :   L24 - binding parameter (6:INTEGER) <- [43]
+2025-07-28 18:45:18.056  TRACE [25772] --- [            main] org.hibernate.orm.jdbc.bind                  :   L24 - binding parameter (7:INTEGER) <- [52]
+2025-07-28 18:45:18.163  DEBUG [25772] --- [            main] org.hibernate.SQL                            :   L135 - 
+    SELECT
+        e1_0.id,
+        e1_0.address,
+        e1_0.age,
+        e1_0.create_time,
+        e1_0.deleted,
+        e1_0.emp_id,
+        e1_0.full_name,
+        e1_0.gender,
+        e1_0.salary,
+        e1_0.update_time,
+        e1_0.username 
+    FROM
+        employee e1_0 
+    WHERE
+        e1_0.username = ? 
+        AND e1_0.salary >= ? 
+        AND e1_0.gender IS NOT NULL 
+        AND e1_0.full_name <> ? 
+        AND e1_0.age IN (?, ?, ?, ?) 
+        AND deleted = 0 
+    LIMIT
+        ?, ?
+2025-07-28 18:45:18.172  TRACE [25772] --- [            main] org.hibernate.orm.jdbc.bind                  :   L24 - binding parameter (1:VARCHAR) <- [michael66]
+2025-07-28 18:45:18.172  TRACE [25772] --- [            main] org.hibernate.orm.jdbc.bind                  :   L24 - binding parameter (2:NUMERIC) <- [7111.21]
+2025-07-28 18:45:18.173  TRACE [25772] --- [            main] org.hibernate.orm.jdbc.bind                  :   L24 - binding parameter (3:VARCHAR) <- [Latoya Williams]
+2025-07-28 18:45:18.174  TRACE [25772] --- [            main] org.hibernate.orm.jdbc.bind                  :   L24 - binding parameter (4:INTEGER) <- [38]
+2025-07-28 18:45:18.174  TRACE [25772] --- [            main] org.hibernate.orm.jdbc.bind                  :   L24 - binding parameter (5:INTEGER) <- [42]
+2025-07-28 18:45:18.175  TRACE [25772] --- [            main] org.hibernate.orm.jdbc.bind                  :   L24 - binding parameter (6:INTEGER) <- [43]
+2025-07-28 18:45:18.175  TRACE [25772] --- [            main] org.hibernate.orm.jdbc.bind                  :   L24 - binding parameter (7:INTEGER) <- [52]
+2025-07-28 18:45:18.176  TRACE [25772] --- [            main] org.hibernate.orm.jdbc.bind                  :   L24 - binding parameter (8:INTEGER) <- [10]
+2025-07-28 18:45:18.177  TRACE [25772] --- [            main] org.hibernate.orm.jdbc.bind                  :   L24 - binding parameter (9:INTEGER) <- [10]
+2025-07-28 18:46:47.670  INFO  [25772] --- [tionShutdownHook] rm.jpa.LocalContainerEntityManagerFactoryBean:   L650 - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-07-28 18:46:47.672  INFO  [25772] --- [tionShutdownHook] com.alibaba.druid.pool.DruidDataSource       :   L2204 - {dataSource-1} closing ...
+2025-07-28 18:46:47.681  INFO  [25772] --- [tionShutdownHook] com.alibaba.druid.pool.DruidDataSource       :   L2277 - {dataSource-1} closed

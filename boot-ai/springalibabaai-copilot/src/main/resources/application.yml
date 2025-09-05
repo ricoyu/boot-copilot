@@ -1,0 +1,15 @@
+spring:
+  ai:
+    deepseek:
+      api-key: ${DEEPSEEK_API_KEY}
+      chat:
+        options:
+          model: deepseek-chat
+    dashscope:
+      api-key: ${DASH_SCOPE_API_KEY}
+      chat:
+        options:
+          model: qwen-plus #不配置默认就是这个
+
+  main:
+    allow-bean-definition-overriding: true

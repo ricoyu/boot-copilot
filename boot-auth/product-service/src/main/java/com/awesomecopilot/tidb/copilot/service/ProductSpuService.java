@@ -1,8 +1,8 @@
 package com.awesomecopilot.tidb.copilot.service;
 
-import com.awesomecopilot.cloud.common.enums.CommonStatusEnum;
 import com.awesomecopilot.tidb.copilot.entity.ProductCategory;
 import com.awesomecopilot.tidb.copilot.entity.ProductSpu;
+import com.awesomecopilot.tidb.copilot.enums.CommonStatusEnum;
 import com.awesomecopilot.tidb.copilot.vo.AppProductSpuPageReqVO;
 import com.awesomecopilot.tidb.copilot.vo.ProductCategoryListReqVO;
 import com.awesomecopilot.tidb.copilot.vo.ProductSpuVO;

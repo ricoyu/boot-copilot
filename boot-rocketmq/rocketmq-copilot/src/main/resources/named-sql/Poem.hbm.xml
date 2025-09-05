@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN" "http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd" >
+<hibernate-mapping>
+    <sql-query name="queryPoems">
+        <![CDATA[
+            select * from poem where 1=1
+            #if($author)
+                and author = :author
+            #end
+            #if($content)
+              and  #like('content', $content)
+            #end
+    	]]>
+    </sql-query>
+</hibernate-mapping>

@@ -1,8 +1,8 @@
 package com.awesomecopilot.tidb.copilot.controller;
 
 
-import com.awesomecopilot.cloud.product.api.dto.ProductSkuRespDTO;
-import com.awesomecopilot.cloud.product.api.sku.ProductSkuApi;
+import com.awesomecopilot.tidb.copilot.api.ProductSkuApi;
+import com.awesomecopilot.tidb.copilot.dto.ProductSkuRespDTO;
 import com.awesomecopilot.tidb.copilot.entity.ProductSku;
 import com.awesomecopilot.tidb.copilot.service.ProductSkuService;
 import com.awesomecopilot.common.lang.exception.BusinessException;

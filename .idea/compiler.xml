@@ -8,23 +8,36 @@
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <module name="tidb-copilot" />
-        <module name="product-service" />
         <module name="auth-service" />
+        <module name="rocketmq-copilot" />
+        <module name="xxljob-copilot" />
+        <module name="springalibabaai-copilot" />
         <module name="boot-orm" />
         <module name="boot-sharding-jdbc" />
+        <module name="product-service" />
+        <module name="springai-copilot" />
+        <module name="quartz-copilot" />
       </profile>
     </annotationProcessing>
   </component>
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
       <module name="auth-service" options="-parameters" />
+      <module name="boot-ai" options="-parameters" />
       <module name="boot-auth" options="-parameters" />
       <module name="boot-copilot" options="-parameters" />
       <module name="boot-orm" options="-parameters" />
+      <module name="boot-rocketmq" options="-parameters" />
       <module name="boot-sharding-jdbc" options="-parameters" />
       <module name="boot-tidb" options="-parameters" />
+      <module name="boot-xxljob" options="-parameters" />
       <module name="product-service" options="-parameters" />
+      <module name="quartz-copilot" options="-parameters" />
+      <module name="rocketmq-copilot" options="-parameters" />
+      <module name="springai-copilot" options="-parameters" />
+      <module name="springalibabaai-copilot" options="-parameters" />
       <module name="tidb-copilot" options="-parameters" />
+      <module name="xxljob-copilot" options="-parameters" />
     </option>
   </component>
 </project>

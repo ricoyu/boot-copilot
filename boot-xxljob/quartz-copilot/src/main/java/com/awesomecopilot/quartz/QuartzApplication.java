@@ -1,11 +1,11 @@
-package com.awesomecopilot.cloud.product;
+package com.awesomecopilot.quartz;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
-import org.springframework.cloud.openfeign.EnableFeignClients;
 import org.springframework.scheduling.annotation.EnableScheduling;
 
 /**
+ * 测试TiDB整合copilot-orm的兼容性
  * <p>
  * Copyright: (C), 2022-07-22 17:12
  * <p>
@@ -15,12 +15,11 @@ import org.springframework.scheduling.annotation.EnableScheduling;
  * @author Rico Yu ricoyu520@gmail.com
  * @version 1.0
  */
-@EnableFeignClients
 @SpringBootApplication
 @EnableScheduling
-public class ProductApplication {
+public class QuartzApplication {
 	
 	public static void main(String[] args) {
-		SpringApplication.run(ProductApplication.class, args);
+		SpringApplication.run(QuartzApplication.class, args);
 	}
 }

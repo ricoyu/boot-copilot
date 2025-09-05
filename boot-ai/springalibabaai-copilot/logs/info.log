@@ -1,0 +1,20 @@
+2025-08-02 20:06:17.822  INFO  [28628] --- [ckground-preinit] org.hibernate.validator.internal.util.Version:   L21 - HV000001: Hibernate Validator 8.0.1.Final
+2025-08-02 20:06:17.872  INFO  [28628] --- [            main] com.awesomecopilot.springai.DeepSeekTest     :   L50 - Starting DeepSeekTest using Java 17.0.11 with PID 28628 (started by ricoyu in D:\Learning\boot-copilot\boot-ai\springai-copilot)
+2025-08-02 20:06:17.873  INFO  [28628] --- [            main] com.awesomecopilot.springai.DeepSeekTest     :   L654 - No active profile set, falling back to 1 default profile: "default"
+2025-08-02 20:06:19.724  INFO  [28628] --- [            main] com.awesomecopilot.springai.DeepSeekTest     :   L56 - Started DeepSeekTest in 2.219 seconds (process running for 3.104)
+2025-08-02 20:09:53.309  INFO  [28652] --- [ckground-preinit] org.hibernate.validator.internal.util.Version:   L21 - HV000001: Hibernate Validator 8.0.1.Final
+2025-08-02 20:09:53.356  INFO  [28652] --- [            main] com.awesomecopilot.springai.DeepSeekTest     :   L50 - Starting DeepSeekTest using Java 17.0.11 with PID 28652 (started by ricoyu in D:\Learning\boot-copilot\boot-ai\springai-copilot)
+2025-08-02 20:09:53.357  INFO  [28652] --- [            main] com.awesomecopilot.springai.DeepSeekTest     :   L654 - No active profile set, falling back to 1 default profile: "default"
+2025-08-02 20:09:55.148  INFO  [28652] --- [            main] com.awesomecopilot.springai.DeepSeekTest     :   L56 - Started DeepSeekTest in 2.148 seconds (process running for 2.989)
+2025-08-02 20:14:27.501  INFO  [25200] --- [ckground-preinit] org.hibernate.validator.internal.util.Version:   L21 - HV000001: Hibernate Validator 8.0.1.Final
+2025-08-02 20:14:27.550  INFO  [25200] --- [            main] com.awesomecopilot.springai.DeepSeekTest     :   L50 - Starting DeepSeekTest using Java 17.0.11 with PID 25200 (started by ricoyu in D:\Learning\boot-copilot\boot-ai\springai-copilot)
+2025-08-02 20:14:27.551  INFO  [25200] --- [            main] com.awesomecopilot.springai.DeepSeekTest     :   L654 - No active profile set, falling back to 1 default profile: "default"
+2025-08-02 20:14:29.285  INFO  [25200] --- [            main] com.awesomecopilot.springai.DeepSeekTest     :   L56 - Started DeepSeekTest in 2.076 seconds (process running for 2.92)
+2025-08-02 20:14:53.282  INFO  [17080] --- [ckground-preinit] org.hibernate.validator.internal.util.Version:   L21 - HV000001: Hibernate Validator 8.0.1.Final
+2025-08-02 20:14:53.329  INFO  [17080] --- [            main] com.awesomecopilot.springai.DeepSeekTest     :   L50 - Starting DeepSeekTest using Java 17.0.11 with PID 17080 (started by ricoyu in D:\Learning\boot-copilot\boot-ai\springai-copilot)
+2025-08-02 20:14:53.330  INFO  [17080] --- [            main] com.awesomecopilot.springai.DeepSeekTest     :   L654 - No active profile set, falling back to 1 default profile: "default"
+2025-08-02 20:14:55.228  INFO  [17080] --- [            main] com.awesomecopilot.springai.DeepSeekTest     :   L56 - Started DeepSeekTest in 2.269 seconds (process running for 3.133)
+2025-08-02 20:24:03.096  INFO  [29484] --- [ckground-preinit] org.hibernate.validator.internal.util.Version:   L21 - HV000001: Hibernate Validator 8.0.1.Final
+2025-08-02 20:24:03.147  INFO  [29484] --- [            main] com.awesomecopilot.springai.DeepSeekTest     :   L50 - Starting DeepSeekTest using Java 17.0.11 with PID 29484 (started by ricoyu in D:\Learning\boot-copilot\boot-ai\springai-copilot)
+2025-08-02 20:24:03.148  INFO  [29484] --- [            main] com.awesomecopilot.springai.DeepSeekTest     :   L654 - No active profile set, falling back to 1 default profile: "default"
+2025-08-02 20:24:04.909  INFO  [29484] --- [            main] com.awesomecopilot.springai.DeepSeekTest     :   L56 - Started DeepSeekTest in 2.102 seconds (process running for 2.957)

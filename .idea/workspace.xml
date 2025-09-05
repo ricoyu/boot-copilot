@@ -4,49 +4,32 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="835668d6-3ab4-4be8-beec-7ab17a2a99cc" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/boot-tidb/tidb-copilot/src/main/java/com/awesomecopilot/tidb/copilot/entity/Employee.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-tidb/tidb-copilot/src/main/resources/ds.yaml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-tidb/tidb-copilot/src/test/java/com/awesomecopilot/tidb/copilot/TiDBApplicationTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-tidb/tidb-copilot/src/test/resources/logback-spring.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/auth-service/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/auth-service/pom.xml" afterDir="false" />
+    <list default="true" id="a9df6812-5f77-44ed-a4e7-eff55f34fa27" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/boot-ai/springai-copilot/src/main/java/com/awesomecopilot/springai/SpringAiApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-ai/springai-copilot/src/test/java/com/awesomecopilot/springai/DeepSeekTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-ai/springai-copilot/src/test/java/com/awesomecopilot/springai/HttpApiTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/api/ProductSkuApi.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/dto/ProductPropertyValueDetailRespDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/dto/ProductSkuRespDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/enums/CommonStatusEnum.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-rocketmq/rocketmq-copilot/src/test/java/com/copilot/boot/rocketmq/consumer/ConsumerTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-rocketmq/rocketmq-copilot/src/test/java/com/copilot/boot/rocketmq/producer/ProducerTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-rocketmq/rocketmq-copilot/src/test/java/com/copilot/boot/rocketmq/producer/TransactionListenerImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-xxljob/quartz-copilot/src/test/java/com/awesomecopilot/quartz/Demo1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-xxljob/quartz-copilot/src/test/java/com/awesomecopilot/quartz/MyScheduler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-xxljob/quartz-copilot/src/test/resources/logback.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-xxljob/xxljob-copilot/src/main/java/com/awesomecopilot/xxljob/config/XxlJobConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-xxljob/xxljob-copilot/src/main/java/com/awesomecopilot/xxljob/jobs/SimpleXxlJob.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-xxljob/xxljob-copilot/src/main/java/com/awesomecopilot/xxljob/service/HelloService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-xxljob/xxljob-copilot/src/main/resources/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-xxljob/xxljob-copilot/src/main/resources/logback-spring.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/boot-auth/product-service/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/config/DeletedTenantIdConditionInterceptor.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/config/DeletedTenantIdConditionInterceptor.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/config/JpaConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/config/JpaConfig.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/controller/AppCategoryController.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/controller/AppCategoryController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/controller/AppProductSkuController.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/controller/AppProductSkuController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/controller/AppProductSpuController.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/controller/AppProductSpuController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/dto/StorageDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/dto/StorageDTO.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/entity/ProductBrowseHistory.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/entity/ProductBrowseHistory.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/entity/ProductCategory.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/entity/ProductCategory.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/entity/ProductSku.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/entity/ProductSku.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/entity/ProductSpu.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/entity/ProductSpu.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/enums/ProductSpuStatusEnum.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/enums/ProductSpuStatusEnum.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/service/ProductBrowseHistoryService.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/service/ProductBrowseHistoryService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/service/ProductSkuService.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/service/ProductSkuService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/service/ProductSpuService.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/service/ProductSpuService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/service/category/ProductCategoryService.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/service/category/ProductCategoryService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/vo/AppCategoryRespVO.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/vo/AppCategoryRespVO.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/vo/AppProductPropertyValueDetailRespVO.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/vo/AppProductPropertyValueDetailRespVO.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/vo/AppProductSpuDetailRespVO.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/vo/AppProductSpuDetailRespVO.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/vo/AppProductSpuPageReqVO.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/vo/AppProductSpuPageReqVO.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/vo/AppProductSpuRespVO.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/vo/AppProductSpuRespVO.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/vo/ProductCategoryListReqVO.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/vo/ProductCategoryListReqVO.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/vo/ProductSpuVO.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/vo/ProductSpuVO.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/src/main/java/com/copilot/boot/poem/PoemApplication.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/src/main/java/com/copilot/boot/poem/config/PoemAppConfig.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/src/main/java/com/copilot/boot/poem/controller/PoetryController.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/src/main/java/com/copilot/boot/poem/dto/CreatePoetryDTO.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/src/main/java/com/copilot/boot/poem/entity/BaseEntity.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/src/main/java/com/copilot/boot/poem/entity/Poem.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/src/main/java/com/copilot/boot/poem/entity/Poet.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/src/main/java/com/copilot/boot/poem/exception/ResourceNotFoundException.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/src/main/java/com/copilot/boot/poem/service/PoetryService.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/src/main/java/com/copilot/boot/poem/vo/AppProductSpuRespVO.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/src/main/java/com/copilot/boot/poem/vo/PoetryVO.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/src/main/resources/application.yaml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/src/main/resources/named-sql/Poem.hbm.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-sharding-jdbc/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/boot-sharding-jdbc/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/ProductApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/ProductApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/controller/AppProductSkuController.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/controller/AppProductSkuController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/service/ProductSpuService.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/service/ProductSpuService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/test/java/com/awesomecopilot/cloud/product/JacksonTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/test/java/com/awesomecopilot/cloud/product/JacksonTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/error.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/error.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/info.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/info.log" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -64,6 +47,11 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="jar://$PROJECT_DIR$/../../.m2/org/apache/rocketmq/rocketmq-client/5.1.4/rocketmq-client-5.1.4-sources.jar!/org/apache/rocketmq/client/consumer/listener/MessageListenerConcurrently.java" root0="FORCE_HIGHLIGHTING" />
+    <setting file="jar://$PROJECT_DIR$/../../.m2/org/apache/rocketmq/rocketmq-client/5.1.4/rocketmq-client-5.1.4-sources.jar!/org/apache/rocketmq/client/consumer/listener/MessageListenerOrderly.java" root0="FORCE_HIGHLIGHTING" />
+    <setting file="jar://$PROJECT_DIR$/../../.m2/org/apache/rocketmq/rocketmq-common/5.1.4/rocketmq-common-5.1.4-sources.jar!/org/apache/rocketmq/common/message/Message.java" root0="FORCE_HIGHLIGHTING" />
+  </component>
   <component name="MavenImportPreferences">
     <option name="generalSettings">
       <MavenGeneralSettings>
@@ -72,11 +60,16 @@
         <option name="userSettingsFile" value="D:\Program files\maven\conf\settings.xml" />
       </MavenGeneralSettings>
     </option>
+    <option name="importingSettings">
+      <MavenImportingSettings>
+        <option name="downloadSourcesAutomatically" value="true" />
+      </MavenImportingSettings>
+    </option>
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 6
 }</component>
-  <component name="ProjectId" id="30G22vlhHtzJCFB9BmGjaattHGM" />
+  <component name="ProjectId" id="30iCTPlVCUTbX4ceHbI8A3mhibM" />
   <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="2" id="Add" />
   </component>
@@ -87,14 +80,47 @@
   </component>
   <component name="PropertiesComponent">{
   &quot;keyToString&quot;: {
-    &quot;JUnit.TiDBApplicationTest.testBetweenPaging.executor&quot;: &quot;Debug&quot;,
-    &quot;JUnit.TiDBApplicationTest.testCount.executor&quot;: &quot;Debug&quot;,
-    &quot;JUnit.TiDBApplicationTest.testGetById.executor&quot;: &quot;Debug&quot;,
-    &quot;JUnit.TiDBApplicationTest.testPaging.executor&quot;: &quot;Debug&quot;,
+    &quot;Application.ConsumerTest.executor&quot;: &quot;Debug&quot;,
+    &quot;Application.Demo1.executor&quot;: &quot;Debug&quot;,
+    &quot;Application.MyScheduler.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.ConsumerTest.testBalanceConsumer.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.ConsumerTest.testConcurrentConsume.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.ConsumerTest.testConsumeDelayMsg.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.ConsumerTest.testConsumeDelayMsg2.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.ConsumerTest.testConsumeTransactionMsg.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.ConsumerTest.testFilterBySQL92.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.ConsumerTest.testFilterByTag.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.ConsumerTest.testRetry.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.ConsumerTest.testSingleQueueConcurrentlyConsume.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.ConsumerTest.testSingleQueueOrderlyConsume.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.DeepSeekTest.testHelloDeepSeek.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.DeepSeekTest.testHelloDeepSeekPrompt.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.DeepSeekTest.testMaxTokens.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.DeepSeekTest.testSelectModel.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.DeepSeekTest.testStop.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.DeepSeekTest.testStream.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.DeepSeekTest.testTemperature.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.HttpApiTest.testDeepseek.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.HttpApiTest.testListModels.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.ProducerTest.testAsyncSend.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.ProducerTest.testSend2SingleQueue.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.ProducerTest.testSendBatch.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.ProducerTest.testSendDelayedMsg.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.ProducerTest.testSendDelayedMsg2.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.ProducerTest.testSendOneway.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.ProducerTest.testSendRetryMsg.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.ProducerTest.testSendSQL92.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.ProducerTest.testSendSelectQueue.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ProducerTest.testSendTransactionMsg.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.ProducerTest.testSendWithTag.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.ProducerTest.testSyncSend.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.ProducerTest.testSyncSendSelectQueue.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.SpringAiAliababaTest.testAudio2Text.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.SpringAiAliababaTest.testHelloDeepSeek.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.SpringAiAliababaTest.testText2Audio.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.SpringAiAliababaTest.testText2Img.executor&quot;: &quot;Debug&quot;,
     &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Notification.DisplayName-DoNotAsk-Database detector&quot;: &quot;数据库检测器&quot;,
     &quot;Notification.DisplayName-DoNotAsk-DatabaseConfigFileWatcher.found&quot;: &quot;Database connection parameters found&quot;,
-    &quot;Notification.DoNotAsk-Database detector&quot;: &quot;true&quot;,
     &quot;Notification.DoNotAsk-DatabaseConfigFileWatcher.found&quot;: &quot;true&quot;,
     &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
     &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
@@ -102,33 +128,29 @@
     &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;Spring Boot.AuthApplication.executor&quot;: &quot;Debug&quot;,
-    &quot;Spring Boot.TiDBApplication.executor&quot;: &quot;Debug&quot;,
+    &quot;Spring Boot.XxlJobExecutorApplication.executor&quot;: &quot;Debug&quot;,
     &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;last_opened_file_path&quot;: &quot;D:/Learning/boot-copilot/boot-tidb/tidb-copilot/src/test/resources&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/Learning/boot-copilot/boot-xxljob/xxljob-copilot/src/main/resources&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;SDKs&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
     &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
     &quot;run.configurations.included.in.services&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+    &quot;settings.editor.selected.configurable&quot;: &quot;Code Search&quot;
   }
 }</component>
+  <component name="ReactorSettings">
+    <option name="notificationShown" value="true" />
+  </component>
   <component name="RebelAgentSelection">
     <selection>jr</selection>
   </component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
-      <recent name="D:\Learning\boot-copilot\boot-tidb\tidb-copilot\src\test\resources" />
-      <recent name="D:\Learning\boot-copilot\boot-auth\auth-service\src\main\resources" />
-      <recent name="D:\Learning\boot-copilot\boot-auth\auth-service\src\main\java\com\copilot\boot\auth\dto" />
-      <recent name="D:\Learning\boot-copilot\boot-auth\auth-service\src\main\java\com\copilot\boot\auth\entity" />
+      <recent name="D:\Learning\boot-copilot\boot-xxljob\xxljob-copilot\src\main\resources" />
     </key>
-    <key name="MoveFile.RECENT_KEYS">
-      <recent name="D:\Learning\boot-copilot\boot-auth\auth-service\src\main\java\com\copilot\boot\" />
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="com.awesomecopilot.quartz" />
+      <recent name="com.awesomecopilot.xxljob" />
     </key>
   </component>
   <component name="RunDashboard">
@@ -138,66 +160,82 @@
       </set>
     </option>
   </component>
-  <component name="RunManager" selected="JUnit.TiDBApplicationTest.testPaging">
-    <configuration name="TiDBApplicationTest.testBetweenPaging" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="tidb-copilot" />
+  <component name="RunManager" selected="Spring Boot.ShardingApplication">
+    <configuration name="ConsumerTest.testConsumeDelayMsg2" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="rocketmq-copilot" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.awesomecopilot.tidb.copilot.*" />
+          <option name="PATTERN" value="com.copilot.boot.rocketmq.consumer.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
-      <option name="PACKAGE_NAME" value="com.awesomecopilot.tidb.copilot" />
-      <option name="MAIN_CLASS_NAME" value="com.awesomecopilot.tidb.copilot.TiDBApplicationTest" />
-      <option name="METHOD_NAME" value="testBetweenPaging" />
+      <option name="PACKAGE_NAME" value="com.copilot.boot.rocketmq.consumer" />
+      <option name="MAIN_CLASS_NAME" value="com.copilot.boot.rocketmq.consumer.ConsumerTest" />
+      <option name="METHOD_NAME" value="testConsumeDelayMsg2" />
       <option name="TEST_OBJECT" value="method" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="TiDBApplicationTest.testCount" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="tidb-copilot" />
+    <configuration name="ConsumerTest.testConsumeTransactionMsg" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="rocketmq-copilot" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.awesomecopilot.tidb.copilot.*" />
+          <option name="PATTERN" value="com.copilot.boot.rocketmq.consumer.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
-      <option name="PACKAGE_NAME" value="com.awesomecopilot.tidb.copilot" />
-      <option name="MAIN_CLASS_NAME" value="com.awesomecopilot.tidb.copilot.TiDBApplicationTest" />
-      <option name="METHOD_NAME" value="testCount" />
+      <option name="PACKAGE_NAME" value="com.copilot.boot.rocketmq.consumer" />
+      <option name="MAIN_CLASS_NAME" value="com.copilot.boot.rocketmq.consumer.ConsumerTest" />
+      <option name="METHOD_NAME" value="testConsumeTransactionMsg" />
       <option name="TEST_OBJECT" value="method" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="TiDBApplicationTest.testGetById" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="tidb-copilot" />
+    <configuration name="ProducerTest.testSendDelayedMsg" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="rocketmq-copilot" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.awesomecopilot.tidb.copilot.*" />
+          <option name="PATTERN" value="com.copilot.boot.rocketmq.producer.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
-      <option name="PACKAGE_NAME" value="com.awesomecopilot.tidb.copilot" />
-      <option name="MAIN_CLASS_NAME" value="com.awesomecopilot.tidb.copilot.TiDBApplicationTest" />
-      <option name="METHOD_NAME" value="testGetById" />
+      <option name="PACKAGE_NAME" value="com.copilot.boot.rocketmq.producer" />
+      <option name="MAIN_CLASS_NAME" value="com.copilot.boot.rocketmq.producer.ProducerTest" />
+      <option name="METHOD_NAME" value="testSendDelayedMsg" />
       <option name="TEST_OBJECT" value="method" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="TiDBApplicationTest.testPaging" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="tidb-copilot" />
+    <configuration name="ProducerTest.testSendDelayedMsg2" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="rocketmq-copilot" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.awesomecopilot.tidb.copilot.*" />
+          <option name="PATTERN" value="com.copilot.boot.rocketmq.producer.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
-      <option name="PACKAGE_NAME" value="com.awesomecopilot.tidb.copilot" />
-      <option name="MAIN_CLASS_NAME" value="com.awesomecopilot.tidb.copilot.TiDBApplicationTest" />
-      <option name="METHOD_NAME" value="testPaging" />
+      <option name="PACKAGE_NAME" value="com.copilot.boot.rocketmq.producer" />
+      <option name="MAIN_CLASS_NAME" value="com.copilot.boot.rocketmq.producer.ProducerTest" />
+      <option name="METHOD_NAME" value="testSendDelayedMsg2" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ProducerTest.testSendTransactionMsg" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="rocketmq-copilot" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.copilot.boot.rocketmq.producer.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.copilot.boot.rocketmq.producer" />
+      <option name="MAIN_CLASS_NAME" value="com.copilot.boot.rocketmq.producer.ProducerTest" />
+      <option name="METHOD_NAME" value="testSendTransactionMsg" />
       <option name="TEST_OBJECT" value="method" />
       <method v="2">
         <option name="Make" enabled="true" />
@@ -219,7 +257,7 @@
     </configuration>
     <configuration name="ProductApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <module name="product-service" />
-      <option name="SPRING_BOOT_MAIN_CLASS" value="com.awesomecopilot.cloud.product.ProductApplication" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.awesomecopilot.tidb.copilot.ProductApplication" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -231,6 +269,20 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="SpringAiAlibabaApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="springalibabaai-copilot" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.awesomecopilot.springaialibaba.SpringAiAlibabaApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SpringAiApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="springai-copilot" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.awesomecopilot.springai.SpringAiApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="TiDBApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <module name="tidb-copilot" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="com.awesomecopilot.tidb.copilot.TiDBApplication" />
@@ -238,63 +290,113 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="XxlJobExecutorApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="xxljob-copilot" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.awesomecopilot.xxljob.XxlJobExecutorApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="JUnit.ConsumerTest.testConsumeDelayMsg2" />
+      <item itemvalue="JUnit.ConsumerTest.testConsumeTransactionMsg" />
+      <item itemvalue="JUnit.ProducerTest.testSendDelayedMsg" />
+      <item itemvalue="JUnit.ProducerTest.testSendDelayedMsg2" />
+      <item itemvalue="JUnit.ProducerTest.testSendTransactionMsg" />
+      <item itemvalue="Spring Boot.AuthApplication" />
+      <item itemvalue="Spring Boot.PoemApplication" />
+      <item itemvalue="Spring Boot.ProductApplication" />
+      <item itemvalue="Spring Boot.ShardingApplication" />
+      <item itemvalue="Spring Boot.SpringAiAlibabaApplication" />
+      <item itemvalue="Spring Boot.SpringAiApplication" />
+      <item itemvalue="Spring Boot.TiDBApplication" />
+      <item itemvalue="Spring Boot.XxlJobExecutorApplication" />
+    </list>
     <recent_temporary>
       <list>
-        <item itemvalue="JUnit.TiDBApplicationTest.testPaging" />
-        <item itemvalue="JUnit.TiDBApplicationTest.testBetweenPaging" />
-        <item itemvalue="JUnit.TiDBApplicationTest.testCount" />
-        <item itemvalue="JUnit.TiDBApplicationTest.testGetById" />
+        <item itemvalue="JUnit.ProducerTest.testSendTransactionMsg" />
+        <item itemvalue="JUnit.ConsumerTest.testConsumeTransactionMsg" />
+        <item itemvalue="JUnit.ProducerTest.testSendDelayedMsg2" />
+        <item itemvalue="JUnit.ConsumerTest.testConsumeDelayMsg2" />
+        <item itemvalue="JUnit.ProducerTest.testSendDelayedMsg" />
       </list>
     </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-9823dce3aa75-fbdcb00ec9e3-intellij.indexing.shared.core-IU-251.25410.129" />
+        <option value="bundled-jdk-9823dce3aa75-fbdcb00ec9e3-intellij.indexing.shared.core-IU-251.28293.39" />
       </set>
     </attachedChunks>
   </component>
-  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="835668d6-3ab4-4be8-beec-7ab17a2a99cc" name="Changes" comment="" />
-      <created>1753239385769</created>
+      <changelist id="a9df6812-5f77-44ed-a4e7-eff55f34fa27" name="Changes" comment="" />
+      <created>1710064803255</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
-      <updated>1753239385769</updated>
-      <workItem from="1753239386773" duration="9701000" />
-      <workItem from="1753517764782" duration="2851000" />
-      <workItem from="1753520626503" duration="1200000" />
-      <workItem from="1753523513550" duration="5621000" />
-      <workItem from="1753569578946" duration="2912000" />
-      <workItem from="1753586724355" duration="5819000" />
-      <workItem from="1753605161657" duration="309000" />
-      <workItem from="1753605683598" duration="24000" />
-      <workItem from="1753606285442" duration="8567000" />
-      <workItem from="1753623101537" duration="463000" />
-      <workItem from="1753667991284" duration="956000" />
-      <workItem from="1753668954185" duration="752000" />
-      <workItem from="1753695966712" duration="1390000" />
+      <updated>1710064803255</updated>
+      <workItem from="1710064804362" duration="649000" />
+      <workItem from="1754101015011" duration="11750000" />
+      <workItem from="1754215853175" duration="4710000" />
+      <workItem from="1754311640182" duration="3957000" />
+      <workItem from="1754396959225" duration="1679000" />
+      <workItem from="1754728644978" duration="170000" />
+      <workItem from="1754899939026" duration="367000" />
+      <workItem from="1755076932419" duration="39000" />
+      <workItem from="1755155956568" duration="1229000" />
+      <workItem from="1755219099011" duration="75000" />
+      <workItem from="1755219340426" duration="624000" />
+      <workItem from="1755245577570" duration="7856000" />
+      <workItem from="1755299778210" duration="1224000" />
+      <workItem from="1755313224550" duration="5238000" />
+      <workItem from="1755390292005" duration="3482000" />
+      <workItem from="1755417617043" duration="2350000" />
+      <workItem from="1755476801940" duration="8815000" />
+      <workItem from="1755826970166" duration="2054000" />
+      <workItem from="1755858211652" duration="8542000" />
+      <workItem from="1756170603883" duration="689000" />
+      <workItem from="1756514779398" duration="2365000" />
+      <workItem from="1756603244125" duration="7259000" />
+      <workItem from="1756634286975" duration="3157000" />
+      <workItem from="1756688059855" duration="8305000" />
+      <workItem from="1756775268240" duration="2386000" />
+      <workItem from="1756867883281" duration="1225000" />
+      <workItem from="1756946722515" duration="2452000" />
+      <workItem from="1756981915199" duration="3666000" />
+      <workItem from="1757035716761" duration="1252000" />
     </task>
     <servers />
   </component>
-  <component name="TypeScriptGeneratedFilesManager">
-    <option name="version" value="3" />
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
       <breakpoints>
         <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/boot-tidb/tidb-copilot/src/test/java/com/awesomecopilot/tidb/copilot/TiDBApplicationTest.java</url>
-          <line>69</line>
-          <option name="timeStamp" value="1" />
+          <url>file://$PROJECT_DIR$/boot-rocketmq/rocketmq-copilot/src/test/java/com/copilot/boot/rocketmq/producer/ProducerTest.java</url>
+          <line>257</line>
+          <option name="timeStamp" value="2" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/boot-tidb/tidb-copilot/src/test/java/com/awesomecopilot/tidb/copilot/TiDBApplicationTest.java</url>
-          <line>46</line>
-          <option name="timeStamp" value="2" />
+          <url>file://$PROJECT_DIR$/boot-rocketmq/rocketmq-copilot/src/test/java/com/copilot/boot/rocketmq/consumer/ConsumerTest.java</url>
+          <line>354</line>
+          <option name="timeStamp" value="5" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
   </component>
 </project>
