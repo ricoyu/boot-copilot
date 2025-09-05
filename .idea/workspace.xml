@@ -241,6 +241,13 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="AuthApplication (1)" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="rocketmq-copilot" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.copilot.boot.rocketmq.AuthApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="AuthApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <module name="auth-service" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="com.copilot.boot.auth.AuthApplication" />
@@ -258,6 +265,13 @@
     <configuration name="ProductApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <module name="product-service" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="com.awesomecopilot.tidb.copilot.ProductApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="QuartzApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="quartz-copilot" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.awesomecopilot.quartz.QuartzApplication" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -303,6 +317,8 @@
       <item itemvalue="JUnit.ProducerTest.testSendDelayedMsg" />
       <item itemvalue="JUnit.ProducerTest.testSendDelayedMsg2" />
       <item itemvalue="JUnit.ProducerTest.testSendTransactionMsg" />
+      <item itemvalue="Spring Boot.AuthApplication (1)" />
+      <item itemvalue="Spring Boot.QuartzApplication" />
       <item itemvalue="Spring Boot.AuthApplication" />
       <item itemvalue="Spring Boot.PoemApplication" />
       <item itemvalue="Spring Boot.ProductApplication" />
