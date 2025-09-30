@@ -5,32 +5,20 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="a9df6812-5f77-44ed-a4e7-eff55f34fa27" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/boot-ai/springai-copilot/src/main/java/com/awesomecopilot/springai/SpringAiApplication.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-ai/springai-copilot/src/test/java/com/awesomecopilot/springai/DeepSeekTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-ai/springai-copilot/src/test/java/com/awesomecopilot/springai/HttpApiTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/api/ProductSkuApi.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/dto/ProductPropertyValueDetailRespDTO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/dto/ProductSkuRespDTO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/enums/CommonStatusEnum.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-rocketmq/rocketmq-copilot/src/test/java/com/copilot/boot/rocketmq/consumer/ConsumerTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-rocketmq/rocketmq-copilot/src/test/java/com/copilot/boot/rocketmq/producer/ProducerTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-rocketmq/rocketmq-copilot/src/test/java/com/copilot/boot/rocketmq/producer/TransactionListenerImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-xxljob/quartz-copilot/src/test/java/com/awesomecopilot/quartz/Demo1.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-xxljob/quartz-copilot/src/test/java/com/awesomecopilot/quartz/MyScheduler.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-xxljob/quartz-copilot/src/test/resources/logback.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-xxljob/xxljob-copilot/src/main/java/com/awesomecopilot/xxljob/config/XxlJobConfig.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-xxljob/xxljob-copilot/src/main/java/com/awesomecopilot/xxljob/jobs/SimpleXxlJob.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-xxljob/xxljob-copilot/src/main/java/com/awesomecopilot/xxljob/service/HelloService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-xxljob/xxljob-copilot/src/main/resources/application.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/boot-xxljob/xxljob-copilot/src/main/resources/logback-spring.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/cloud/product/ProductApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/ProductApplication.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/controller/AppProductSkuController.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/controller/AppProductSkuController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/service/ProductSpuService.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/main/java/com/awesomecopilot/tidb/copilot/service/ProductSpuService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/boot-auth/product-service/src/test/java/com/awesomecopilot/cloud/product/JacksonTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-auth/product-service/src/test/java/com/awesomecopilot/cloud/product/JacksonTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-xxljob/xxljob-copilot/src/main/java/com/awesomecopilot/xxljob/config/JpaConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-xxljob/xxljob-copilot/src/main/java/com/awesomecopilot/xxljob/entity/UserMobilePlan.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-xxljob/xxljob-copilot/src/main/java/com/awesomecopilot/xxljob/jobs/DemoGlueJobHandler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-xxljob/xxljob-copilot/src/main/java/com/awesomecopilot/xxljob/service/MobileService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-xxljob/xxljob-copilot/src/main/resources/aap.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/boot-xxljob/xxljob-copilot/src/main/resources/application.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-xxljob/xxljob-copilot/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/boot-xxljob/xxljob-copilot/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-xxljob/xxljob-copilot/src/main/java/com/awesomecopilot/xxljob/jobs/SimpleXxlJob.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-xxljob/xxljob-copilot/src/main/java/com/awesomecopilot/xxljob/jobs/SimpleXxlJob.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-xxljob/xxljob-copilot/src/main/java/com/awesomecopilot/xxljob/service/HelloService.java" beforeDir="false" afterPath="$PROJECT_DIR$/boot-xxljob/xxljob-copilot/src/main/java/com/awesomecopilot/xxljob/service/HelloService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boot-xxljob/xxljob-copilot/src/main/resources/application.properties" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/logs/error.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/error.log" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/logs/info.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/info.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/sharding-error.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/sharding-error.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/sharding-info.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/sharding-info.log" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -45,6 +33,11 @@
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="v17.0.0-jdk8" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="HighlightingSettingsPerFile">
@@ -128,6 +121,7 @@
     &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;Spring Boot.ShardingApplication.executor&quot;: &quot;Run&quot;,
     &quot;Spring Boot.XxlJobExecutorApplication.executor&quot;: &quot;Debug&quot;,
     &quot;git-widget-placeholder&quot;: &quot;master&quot;,
     &quot;last_opened_file_path&quot;: &quot;D:/Learning/boot-copilot/boot-xxljob/xxljob-copilot/src/main/resources&quot;,
@@ -135,7 +129,7 @@
     &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
     &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
     &quot;run.configurations.included.in.services&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;Code Search&quot;
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
   }
 }</component>
   <component name="ReactorSettings">
@@ -160,7 +154,7 @@
       </set>
     </option>
   </component>
-  <component name="RunManager" selected="Spring Boot.ShardingApplication">
+  <component name="RunManager" selected="Spring Boot.XxlJobExecutorApplication">
     <configuration name="ConsumerTest.testConsumeDelayMsg2" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="rocketmq-copilot" />
       <extension name="coverage">
@@ -304,7 +298,7 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="XxlJobExecutorApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+    <configuration name="XxlJobExecutorApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" singleton="false" nameIsGenerated="true">
       <module name="xxljob-copilot" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="com.awesomecopilot.xxljob.XxlJobExecutorApplication" />
       <method v="2">
@@ -331,17 +325,17 @@
     <recent_temporary>
       <list>
         <item itemvalue="JUnit.ProducerTest.testSendTransactionMsg" />
-        <item itemvalue="JUnit.ConsumerTest.testConsumeTransactionMsg" />
-        <item itemvalue="JUnit.ProducerTest.testSendDelayedMsg2" />
-        <item itemvalue="JUnit.ConsumerTest.testConsumeDelayMsg2" />
         <item itemvalue="JUnit.ProducerTest.testSendDelayedMsg" />
+        <item itemvalue="JUnit.ProducerTest.testSendDelayedMsg2" />
+        <item itemvalue="JUnit.ConsumerTest.testConsumeTransactionMsg" />
+        <item itemvalue="JUnit.ConsumerTest.testConsumeDelayMsg2" />
       </list>
     </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-9823dce3aa75-fbdcb00ec9e3-intellij.indexing.shared.core-IU-251.28293.39" />
+        <option value="bundled-jdk-9823dce3aa75-fbdcb00ec9e3-intellij.indexing.shared.core-IU-251.26094.121" />
       </set>
     </attachedChunks>
   </component>
@@ -381,6 +375,11 @@
       <workItem from="1756946722515" duration="2452000" />
       <workItem from="1756981915199" duration="3666000" />
       <workItem from="1757035716761" duration="1252000" />
+      <workItem from="1757066323445" duration="599000" />
+      <workItem from="1757131957551" duration="7839000" />
+      <workItem from="1757555225597" duration="18000" />
+      <workItem from="1757731207194" duration="877000" />
+      <workItem from="1759191060877" duration="11000" />
     </task>
     <servers />
   </component>
@@ -394,22 +393,6 @@
         </entry>
       </map>
     </option>
-  </component>
-  <component name="XDebuggerManager">
-    <breakpoint-manager>
-      <breakpoints>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/boot-rocketmq/rocketmq-copilot/src/test/java/com/copilot/boot/rocketmq/producer/ProducerTest.java</url>
-          <line>257</line>
-          <option name="timeStamp" value="2" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/boot-rocketmq/rocketmq-copilot/src/test/java/com/copilot/boot/rocketmq/consumer/ConsumerTest.java</url>
-          <line>354</line>
-          <option name="timeStamp" value="5" />
-        </line-breakpoint>
-      </breakpoints>
-    </breakpoint-manager>
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
